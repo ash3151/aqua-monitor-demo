@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: aqua-monitor
+    env: docker
+    plan: free

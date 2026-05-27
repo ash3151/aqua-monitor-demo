@@ -1,0 +1,19 @@
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node/React
+node_modules/
+dist/
+.env.local
+
+
+
+# VS Code
+.vscode/
